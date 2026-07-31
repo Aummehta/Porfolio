@@ -66,7 +66,7 @@ export function Navbar() {
             <a
               key={link.name}
               href={link.href}
-              onClick={(e) => {
+              onClick={() => {
                 setActiveSection(link.name);
                 isClickScrolling.current = true;
                 setTimeout(() => {
@@ -122,7 +122,7 @@ export function Navbar() {
                 <a
                   key={link.name}
                   href={link.href}
-                  onClick={(e) => {
+                  onClick={() => {
                     setMobileMenuOpen(false);
                     setActiveSection(link.name);
                     isClickScrolling.current = true;
