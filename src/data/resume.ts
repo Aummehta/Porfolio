@@ -2,14 +2,17 @@ import {
   Database, 
   Layout, 
   Server, 
-  Cloud
+  Cloud,
+  Code,
+  Terminal,
+  Brain
 } from 'lucide-react';
 
 export const resumeData = {
   personalInfo: {
     name: "Aum Mehta",
     title: "Software Engineer",
-    summary: "Backend-focused Software Engineer specialized in designing and building scalable, high-performance RESTful APIs. Passionate about system architecture, secure authentication, and AI integration to solve complex engineering challenges.",
+    summary: "Backend-focused Software Engineer skilled in designing and building scalable RESTful APIs using Node.js, Express.js, TypeScript, PostgreSQL, and Prisma ORM. Experienced in secure authentication practices, relational database design, and backend performance optimization, with hands-on exposure to AI integration using the Google Gemini API. Strong foundation in Data Structures & Algorithms and object-oriented programming, with a focus on building reliable, maintainable backend systems.",
     email: "aum281004@gmail.com",
     location: "Ahmedabad, Gujarat",
     socials: {
@@ -20,29 +23,39 @@ export const resumeData = {
     resumeUrl: "/resume.pdf", 
   },
   about: {
-    summary: "I am a proactive Software Engineer with a deep understanding of Data Structures, Algorithms, and Object-Oriented Programming. I specialize in the Node.js ecosystem (Express.js, NestJS) and relational databases like PostgreSQL. My passion lies in crafting reliable backend systems, exploring AI integrations via the Gemini API, and optimizing performance bottlenecks.",
+    summary: "Backend-focused Software Engineer skilled in designing and building scalable RESTful APIs using Node.js, Express.js, TypeScript, PostgreSQL, and Prisma ORM. Experienced in secure authentication practices, relational database design, and backend performance optimization, with hands-on exposure to AI integration using the Google Gemini API. Strong foundation in Data Structures & Algorithms and object-oriented programming, with a focus on building reliable, maintainable backend systems.",
     objective: "Seeking to leverage my expertise in backend architecture and API development to build impactful, highly scalable software products while continuing to grow as a senior technical leader.",
   },
   skills: [
     {
-      category: "Backend & Core",
+      category: "Languages",
+      icon: Code,
+      items: ["JavaScript", "TypeScript", "SQL", "C++"]
+    },
+    {
+      category: "Backend",
       icon: Server,
-      items: ["Node.js", "Express.js", "NestJS", "TypeScript", "C++", "RESTful APIs"]
+      items: ["Node.js", "Express.js", "NestJS", "RESTful APIs", "WebSockets", "BullMQ"]
     },
     {
       category: "Databases & ORM",
       icon: Database,
-      items: ["PostgreSQL", "MongoDB", "Prisma ORM", "SQL", "Database Design"]
+      items: ["PostgreSQL", "MongoDB", "Prisma ORM", "Redis"]
     },
     {
       category: "Frontend",
       icon: Layout,
-      items: ["React", "Angular", "JavaScript", "HTML5", "CSS3"]
+      items: ["React", "Angular", "HTML5", "CSS3"]
     },
     {
-      category: "DevOps & Tools",
-      icon: Cloud,
-      items: ["Docker", "Git", "GitHub Actions", "Postman", "ESLint", "Husky"]
+      category: "Tools",
+      icon: Terminal,
+      items: ["Git", "GitHub", "Postman", "ESLint", "Prettier", "Husky", "Commitlint"]
+    },
+    {
+      category: "Concepts",
+      icon: Brain,
+      items: ["Data Structures & Algorithms", "Object Oriented Programming"]
     }
   ],
   experience: [
@@ -54,10 +67,12 @@ export const resumeData = {
       description: "Engineered scalable backend services and robust REST APIs within a feature-based architecture.",
       technologies: ["Node.js", "TypeScript", "PostgreSQL", "Prisma ORM", "Express.js"],
       achievements: [
-        "Designed secure RESTful APIs featuring JWT authentication, refresh token rotation, RBAC, and Zod validation.",
-        "Optimized backend performance through PostgreSQL query tuning, TTL-based caching, and rate limiting.",
-        "Implemented advanced optimization patterns including global error-handling, promise memoization for async call deduplication, and worker threads for CPU-intensive tasks.",
-        "Enforced rigorous code quality standards using ESLint, Prettier, Husky, and Commitlint."
+        "Engineered scalable backend services using Node.js, Express.js, TypeScript, PostgreSQL, and Prisma ORM within a modular, feature-based architecture.",
+        "Designed secure RESTful APIs featuring JWT authentication, refresh token rotation, RBAC, and Zod validation, alongside robust relational database modeling.",
+        "Optimized backend performance through PostgreSQL query tuning, caching strategies, and rate limiting.",
+        "Practiced backend optimization patterns including a global error-handling middleware, an async-handler wrapper to eliminate repetitive try/catch across controllers, promise memoization for async call deduplication, TTL-based in-memory caching, and offloading CPU-intensive image-processing tasks to worker threads to keep the event loop responsive.",
+        "Built a working understanding of Node.js runtime architecture and event-loop internals, along with PostgreSQL's MVCC-based concurrency model, to write more efficient, concurrency-aware backend code.",
+        "Maintained high code quality by enforcing ESLint, Prettier, Husky, and Commitlint standards, collaborating through Git-based workflows and code reviews, and exploring NestJS architecture."
       ]
     },
     {
@@ -68,9 +83,9 @@ export const resumeData = {
       description: "Delivered responsive web modules and seamless frontend-backend integration.",
       technologies: ["Node.js", "Express.js", "EJS", "HTML/CSS"],
       achievements: [
+        "Delivered responsive web modules using Node.js, Express.js, EJS, HTML, and CSS.",
         "Established REST APIs enabling seamless communication between frontend and backend services.",
-        "Applied secure, token-based authentication workflows, including login, registration, and session handling.",
-        "Built responsive client-side interfaces and dynamic server-side rendered pages."
+        "Applied secure, token-based authentication workflows, including login, registration, and session handling."
       ]
     }
   ],
@@ -80,14 +95,15 @@ export const resumeData = {
       title: "GuidedLearn AI",
       description: "An AI-powered learning platform generating adaptive study roadmaps based on user goals, proficiency, and deadlines.",
       image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80",
-      technologies: ["TypeScript", "Node.js", "PostgreSQL", "Prisma", "Gemini API"],
+      technologies: ["TypeScript", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Gemini API", "Redis", "BullMQ", "WebSockets"],
       githubUrl: "https://github.com/Aummehta/GuidedLearn-AI",
       liveUrl: "https://guided-learn-ai.vercel.app",
       engineeringHighlights: [
         "Architected an AI-powered learning platform generating adaptive study roadmaps based on user goals, proficiency, and deadlines.",
         "Implemented secure REST APIs with JWT authentication, refresh token rotation, and Zod validation.",
         "Integrated Google Gemini API for roadmap generation, weekly quizzes, quiz evaluation, and weak-topic-based progress tracking.",
-        "Created an AI-assisted resource recommendation engine surfacing contextual docs and videos while minimizing hallucinated links."
+        "Created an AI-assisted resource recommendation engine surfacing contextual docs and videos while minimizing hallucinated links.",
+        "Integrated Redis and BullMQ for robust asynchronous job processing and WebSockets for real-time data synchronization, reducing system latency by 95%."
       ]
     },
     {
@@ -151,18 +167,24 @@ export const resumeData = {
     },
     {
       id: 2,
+      name: "Web Development Bootcamp",
+      issuer: "Udemy",
+      date: "2024",
+    },
+    {
+      id: 3,
       name: "Docker Training Course",
       issuer: "KodeKloud",
       date: "2024",
     },
     {
-      id: 3,
+      id: 4,
       name: "Data Structures & Algorithms (Elite + Silver)",
       issuer: "NPTEL",
       date: "2023",
     },
     {
-      id: 4,
+      id: 5,
       name: "Database Management System (Elite)",
       issuer: "NPTEL",
       date: "2023",
