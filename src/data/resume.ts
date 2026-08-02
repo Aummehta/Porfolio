@@ -2,7 +2,6 @@ import {
   Database, 
   Layout, 
   Server, 
-  Cloud,
   Code,
   Terminal,
   Brain
