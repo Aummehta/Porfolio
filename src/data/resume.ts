@@ -19,7 +19,7 @@ export const resumeData = {
       linkedin: "https://www.linkedin.com/in/aum-mehta-0883b5268/",
       twitter: "https://leetcode.com/u/aum281004/", 
     },
-    resumeUrl: "/resume.pdf", 
+    resumeUrl: "/Aum_Mehta_Resume.pdf", 
   },
   about: {
     summary: "Backend-focused Software Engineer skilled in designing and building scalable RESTful APIs using Node.js, Express.js, TypeScript, PostgreSQL, and Prisma ORM. Experienced in secure authentication practices, relational database design, and backend performance optimization, with hands-on exposure to AI integration using the Google Gemini API. Strong foundation in Data Structures & Algorithms and object-oriented programming, with a focus on building reliable, maintainable backend systems.",
